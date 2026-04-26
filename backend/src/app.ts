@@ -13,7 +13,9 @@ app.use(
     origin: process.env.CORS_ORIGIN ?? "*"
   })
 );
-
+app.get("/", (_req, res) => {
+  res.json({ message: "server is up and running" });
+});
 app.use(express.json({ limit: "2mb" }));
 app.use(morgan("dev"));
 

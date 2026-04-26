@@ -4,6 +4,11 @@
 - Frontend: React + Vite + TypeScript
 - Database: MongoDB
 
+## Live Links
+
+- Backend: https://logs-ingestor.onrender.com/
+- Frontend: https://logs-ingestor.netlify.app/
+
 
 ## Quick Start
 
